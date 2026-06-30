@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\bin\Debug\SpongeBobPlatformer.exe.config
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\bin\Debug\SpongeBobPlatformer.exe
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\bin\Debug\SpongeBobPlatformer.pdb
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.Form1.resources
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.Properties.Resources.resources
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.csproj.GenerateResource.cache
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.exe
+C:\Users\User\source\repos\SpongeBobPlatformer\SpongeBobPlatformer\obj\Debug\SpongeBobPlatformer.pdb
